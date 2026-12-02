@@ -1,1 +1,1 @@
-2026-12-02 06:54:40 +0800 travel event=schedule action=departed
+2026-12-02 08:00:46 +0800 travel event=workflow_dispatch action=claimed
